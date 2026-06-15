@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array-sorting</title>
+</head>
+<body>
+
+    <div id="output"></div>
+    <br>
+    <div id="output2"></div>
+<script>
+    // ascending order
+  const number = [10, 8, 3, 6, 8, 4, 36, 55];
+  number.sort((a, b) => b - a);
+  document.getElementById("output").textContent = number;
+
+  // descending order
+  const numbers = [10, 8, 3, 6, 8, 4, 36, 55];
+  numbers.sort((a, b) => a - b);
+  document.getElementById("output2").textContent = numbers;
+</script>
+    
+</body>
+</html>
+
